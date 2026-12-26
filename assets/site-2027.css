@@ -51,3 +51,53 @@ h1,h2,h3,.brand-type strong,.tech-name,.research-code,.brand-panel strong,.foote
 
 /* The supplied circular institutional logo, displayed without changing its artwork. */
 .brand img,.brand-panel img{border-radius:50%;object-fit:contain}
+
+/* Institutional refinement — mask only the background surrounding the authentic supplied artwork. */
+.brand img,.brand-panel img,.footer-brand img{border-radius:0;clip-path:polygon(48.525% 7.695%,43.900% 8.174%,39.673% 9.131%,36.722% 10.088%,34.330% 11.045%,32.337% 12.002%,30.582% 12.959%,28.987% 13.915%,27.552% 14.872%,26.196% 15.829%,25.000% 16.786%,23.884% 17.743%,22.767% 18.700%,21.730% 19.657%,20.774% 20.614%,19.896% 21.571%,19.019% 22.528%,18.222% 23.485%,17.504% 24.442%,16.786% 25.399%,16.069% 26.356%,15.431% 27.313%,14.793% 28.270%,14.234% 29.226%,13.676% 30.183%,13.118% 31.140%,12.640% 32.097%,12.161% 33.054%,11.762% 34.011%,11.364% 34.968%,10.965% 35.925%,10.566% 36.882%,10.247% 37.839%,9.928% 38.796%,9.689% 39.753%,9.450% 40.710%,9.211% 41.667%,8.971% 42.624%,8.812% 43.581%,8.652% 44.537%,8.493% 45.494%,8.413% 46.451%,8.333% 47.408%,8.254% 48.365%,8.174% 49.322%,8.174% 50.279%,8.254% 51.236%,8.254% 52.193%,8.333% 53.150%,8.413% 54.107%,8.573% 55.064%,8.732% 56.021%,8.892% 56.978%,9.131% 57.935%,9.290% 58.892%,9.530% 59.848%,9.848% 60.805%,10.167% 61.762%,10.486% 62.719%,10.805% 63.676%,11.204% 64.633%,11.603% 65.590%,12.002% 66.547%,12.480% 67.504%,12.959% 68.461%,13.437% 69.418%,13.995% 70.375%,14.553% 71.332%,15.191% 72.289%,15.829% 73.246%,16.467% 74.203%,17.185% 75.159%,17.982% 76.116%,18.700% 77.073%,19.577% 78.030%,20.455% 78.987%,21.332% 79.944%,22.289% 80.901%,23.325% 81.858%,24.442% 82.815%,25.638% 83.772%,26.914% 84.729%,28.270% 85.686%,29.785% 86.643%,31.539% 87.600%,33.453% 88.557%,35.606% 89.514%,38.317% 90.470%,42.145% 91.427%,48.525% 92.145%,50.359% 92.145%,56.499% 91.427%,60.247% 90.470%,62.959% 89.514%,65.112% 88.557%,66.946% 87.600%,68.700% 86.643%,70.215% 85.686%,71.571% 84.729%,72.927% 83.772%,74.123% 82.815%,75.239% 81.858%,76.276% 80.901%,77.313% 79.944%,78.270% 78.987%,79.147% 78.030%,80.024% 77.073%,80.821% 76.116%,81.619% 75.159%,82.257% 74.203%,82.974% 73.246%,83.612% 72.289%,84.250% 71.332%,84.809% 70.375%,85.367% 69.418%,85.925% 68.461%,86.404% 67.504%,86.882% 66.547%,87.281% 65.590%,87.679% 64.633%,88.078% 63.676%,88.397% 62.719%,88.796% 61.762%,89.115% 60.805%,89.354% 59.848%,89.593% 58.892%,89.833% 57.935%,90.072% 56.978%,90.231% 56.021%,90.391% 55.064%,90.470% 54.107%,90.550% 53.150%,90.630% 52.193%,90.710% 51.236%,90.710% 50.279%,90.710% 49.322%,90.710% 48.365%,90.630% 47.408%,90.550% 46.451%,90.391% 45.494%,90.311% 44.537%,90.152% 43.581%,89.992% 42.624%,89.833% 41.667%,89.593% 40.710%,89.354% 39.753%,89.115% 38.796%,88.796% 37.839%,88.477% 36.882%,88.158% 35.925%,87.759% 34.968%,87.440% 34.011%,86.962% 33.054%,86.563% 32.097%,86.085% 31.140%,85.606% 30.183%,85.048% 29.226%,84.490% 28.270%,83.931% 27.313%,83.293% 26.356%,82.656% 25.399%,81.938% 24.442%,81.220% 23.485%,80.423% 22.528%,79.625% 21.571%,78.748% 20.614%,77.791% 19.657%,76.834% 18.700%,75.797% 17.743%,74.601% 16.786%,73.405% 15.829%,72.129% 14.872%,70.694% 13.915%,69.179% 12.959%,67.424% 12.002%,65.431% 11.045%,63.118% 10.088%,60.247% 9.131%,56.100% 8.174%,51.635% 7.695%);transform:scale(1.175);transform-origin:50% 50%;object-fit:contain;flex-shrink:0}
+.site-header{background:#081b38f7;border-color:#c1d7ff20;box-shadow:0 5px 24px #06142a24;backdrop-filter:blur(14px)}
+.navlinks a{position:relative;padding:10px 0;transition:color .18s}
+.navlinks a:hover,.navlinks a[aria-current="location"]{color:#fff;text-decoration:none}
+.navlinks a::after{content:"";position:absolute;left:0;right:0;bottom:3px;height:2px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .2s}
+.navlinks a:hover::after,.navlinks a[aria-current="location"]::after,.navlinks a:focus-visible::after{transform:scaleX(1)}
+.hero:before{background:linear-gradient(90deg,#030e24de 0%,#04132cb3 37%,#07173218 82%),linear-gradient(0deg,#04112920,transparent 20%)}
+.hero-copy .actions{gap:14px}.hero-copy .btn{padding:15px 23px;min-height:52px}
+.btn{transition:color .2s,background .2s,border-color .2s,box-shadow .2s,transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.primary{background:#d71938;border-color:#d71938}
+.btn.primary:hover{background:#b8112e;border-color:#b8112e}
+.block{padding-top:94px;padding-bottom:94px}
+.tech-card{box-shadow:0 5px 18px #122a4b08;transition:border-color .24s,box-shadow .24s,transform .24s}
+.tech-card:hover{border-color:#90add0;box-shadow:0 14px 36px #122a4b14;transform:translateY(-3px)}
+.tech-visual img{transition:transform .55s cubic-bezier(.2,.8,.2,1)}
+.tech-card:hover .tech-visual img{transform:scale(1.025)}
+.integration{box-shadow:0 15px 38px #081c3d14}.flow-step{transition:background .2s,border-color .2s}.flow-step:hover{background:#ffffff14;border-color:#b8cfff88}
+.blue-band{background:linear-gradient(112deg,#0b2851,#164580 64%,#164e9e)}
+.research-card{transition:background .2s}.research-card:hover{background:#f1f6fd}
+.research-card .text-link{width:fit-content}
+.publication{transition:box-shadow .2s,border-color .2s}.publication:hover{border-left-color:var(--red);box-shadow:0 5px 18px #122a4b0b}
+.brand-panel{min-height:380px}.brand-panel img{width:178px;height:178px;margin-bottom:16px}
+.contact-band{border-top:3px solid var(--red);background:radial-gradient(ellipse at 88% 8%,#1c467a65,transparent 60%),linear-gradient(110deg,#081b38,#0d2b53)}
+.contact h2{max-width:620px}
+.contact-list a{position:relative;padding:15px 35px 15px 4px}
+.contact-list a::after{content:"↗";position:absolute;right:5px;top:50%;transform:translateY(-50%);font-size:19px;color:#a4c0e5;transition:color .15s,transform .15s}
+.contact-list a:hover::after{color:#fff;transform:translate(2px,-53%)}
+.site-footer{background:#06142c;color:#b8cce7;border-top:1px solid #93b9f220;font-size:14px}
+.footer-main{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,.75fr) minmax(0,1.1fr);gap:clamp(24px,4.7vw,72px);padding-top:42px;padding-bottom:36px;align-items:start}
+.footer-identity{min-width:0}.footer-brand{display:flex;align-items:center;gap:15px;text-decoration:none;width:fit-content}
+.footer-brand img{width:67px;height:67px}.footer-brand strong{display:block;font-size:24px;letter-spacing:.055em;line-height:1.1;color:#fff}
+.footer-brand div>span{display:block;font-size:9.5px;line-height:1.45;color:#afc7e7;margin-top:5px;letter-spacing:.07em;font-weight:600}
+.footer-identity p{font-size:13px;margin-top:16px;line-height:1.6}
+.footer-nav,.footer-connect{display:flex;flex-direction:column;align-items:flex-start;gap:10px;min-width:0}
+.footer-main h2{font-size:13px;font-weight:700;color:#fff;letter-spacing:.10em;line-height:1.4;text-transform:uppercase;margin:3px 0 4px}
+.footer-nav a,.footer-connect a{color:#b8cce7;line-height:1.5;transition:color .18s;overflow-wrap:anywhere}
+.footer-nav a:hover,.footer-connect a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
+.footer-social{display:flex;flex-wrap:wrap;gap:7px 15px;margin-top:3px}
+.footer-social a{font-size:13px}
+.footer-bottom{display:flex;align-items:center;justify-content:space-between;gap:18px;border-top:1px solid #b0c8e72b;padding-top:17px;padding-bottom:20px;font-size:12px;color:#a9bad7}
+.back-top{display:inline-flex;align-items:center;gap:12px;color:#e3edff;font-size:13px;font-weight:600}
+.back-top span:last-child{font-size:18px;width:33px;height:33px;display:grid;place-items:center;border:1px solid #9ab8df64;border-radius:50%;transition:background .18s,border-color .18s}
+.back-top:hover span:last-child{background:#173d71;border-color:#b0c8e7}
+@media(max-width:1100px){.footer-main{gap:28px}.footer-brand strong{font-size:21px}.footer-brand img{width:57px;height:57px}.footer-brand div>span{font-size:9px}}
+@media(max-width:800px){.block{padding-top:59px;padding-bottom:59px}.hero:before{background:linear-gradient(90deg,#030e24ed,#04132ca8 78%,#0717327a)}.navlinks a{padding:12px 0}.navlinks a::after{right:auto;width:39px;bottom:4px}.hero-copy .btn{padding:12px 17px;min-height:47px}.tech-card:hover,.btn:hover{transform:none}.brand-panel{min-height:310px}.brand-panel img{width:151px;height:151px}.footer-main{grid-template-columns:1fr 1fr;gap:26px 21px;padding-top:32px;padding-bottom:28px}.footer-identity{grid-column:1/-1;padding-bottom:20px;border-bottom:1px solid #b0c8e727}.footer-brand img{width:62px;height:62px}.footer-brand strong{font-size:23px}.footer-bottom{align-items:center;gap:12px}.footer-bottom p{max-width:62%}}
+@media(max-width:400px){.footer-main{grid-template-columns:1fr;gap:24px}.footer-identity{grid-column:auto}.footer-bottom p{font-size:11px}.back-top{gap:7px;font-size:11px}.back-top span:last-child{width:28px;height:28px}.hero-copy .actions{gap:9px}.hero-copy .btn{font-size:13px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}.tech-card:hover,.tech-card:hover .tech-visual img,.btn:hover{transform:none}}
